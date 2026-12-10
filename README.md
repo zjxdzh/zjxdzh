@@ -18,7 +18,11 @@ Operit 平台的 ToolPkg 插件（`com.deskpet`）。桌面宠物形态的 DeepS
 | 技术要点 | 从 Operit 本机模型配置读取 API Key，余额请求只发往 `api.deepseek.com/user/balance`，不外传、不落盘 |
 | 迭代记录 | 1.0.0 → 1.8.1：悬浮窗兼容、坐标 bug、按压/释放音效、移除 `pet_move` 工具、自定义计价修复 |
 
-数据来源：Operit 应用内「包管理 → DeepSeek 查余额桌宠」页面，可当场核对。
+发布者凭证 —— Operit 应用内「包管理」页面，作者与分享者均为本账号：
+
+[![Operit 包管理页面：作者 zjxdzh、分享者 zjxdzh，下载量 4041，点赞 26，评论 28](assets/deskpet-market.jpg)](https://github.com/zjxdzh/zjxdzh/blob/main/assets/deskpet-market.jpg)
+
+*点击查看原图。同一账号在 OperitForge 亦留有 [v1.0.0 / v1.0.1 的 GitHub 发布记录](https://github.com/zjxdzh/OperitForge/releases)。*
 
 ## 参与共建
 
