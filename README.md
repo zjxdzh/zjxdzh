@@ -1,0 +1,70 @@
+# 你好，我是 zjxdzh
+
+Android × AI Agent。把桌面级运行时搬进手机，并做成能日常使用的小工具。
+
+我主要做 Operit 生态里的 ToolPkg 插件：一个自己主导的桌宠，两个参与共建的侧栏。
+
+## 作品
+
+### DeepSeek 查余额桌宠 · 主要开发者
+
+Operit 平台的 ToolPkg 插件（`com.deskpet`）。桌面宠物形态的 DeepSeek 余额查询工具：启动即唤醒，长按 2 秒隐藏；台词与皮肤完全可自定义，包内附面向 AI 的改包指南，用户可以让 AI 自己拆包换形象。
+
+| | |
+| --- | --- |
+| 最新版本 | v1.8.1 |
+| 首次发布 | 2026-09-12 |
+| 市场数据 | **4,041** 次下载 · 26 赞 · 28 条评论 |
+| 技术要点 | 从 Operit 本机模型配置读取 API Key，余额请求只发往 `api.deepseek.com/user/balance`，不外传、不落盘 |
+| 迭代记录 | 1.0.0 → 1.8.1：悬浮窗兼容、坐标 bug、按压/释放音效、移除 `pet_move` 工具、自定义计价修复 |
+
+数据来源：Operit 应用内「包管理 → DeepSeek 查余额桌宠」页面，可当场核对。
+
+## 参与共建
+
+### DeepSeek Harness 运行时侧栏 · 共同署名作者（2026-08 起）
+
+Operit 官方示例插件 `com.operit.sidebar_deepseek_harness`，把 DeepSeek Harness 的 Web Runtime 跑在本机 Linux 回环地址上，由侧栏 WebView 承载官方 Web UI，并提供服务状态与启停控制。
+
+上游 manifest 的作者字段为：
+
+```
+AAswordsman & luojiaping & 空悲切 & zjxdzh
+```
+
+- 署名出处：[`examples/sidebar_deepseek_harness/manifest.json`](https://github.com/AAswordman/Operit/blob/main/examples/sidebar_deepseek_harness/manifest.json)
+- 我负责的部分：插件打包与版本发布、宿主 API 适配、兼容性验证
+- 我发布的版本：[v0.1.0](https://github.com/zjxdzh/OperitForge/releases/tag/package-com-operit-sidebar-deepseek-harness-v0.1.0)（2026-08-14）→ [v0.7.2](https://github.com/zjxdzh/OperitForge/releases/tag/package-com-operit-deepseek-harness-v0.7.2)（2026-09-11）→ [v0.7.3](https://github.com/zjxdzh/OperitForge/releases/tag/package-com-operit-deepseek-harness-v0.7.3)（2026-09-13）
+- 该插件发布资产的累计下载：8,941 次（v0.7.2，项目数据，非个人数据）
+
+### 侧边栏酒馆 · 维护与发布
+
+`com.operit.sidebar_sillytavern`，在侧栏中直接打开本地 SillyTavern。
+
+- 上游示例：[`examples/sidebar_sillytavern`](https://github.com/AAswordman/Operit/tree/main/examples/sidebar_sillytavern)
+- 我发布：[v0.1.1](https://github.com/zjxdzh/OperitForge/releases/tag/package-com-operit-sidebar-sillytavern-v0.1.1)（2026-09-15，846 次下载）
+- 我负责的部分：版本维护与发布
+
+## 时间线
+
+| 日期 | 事件 |
+| --- | --- |
+| 2026-08-03 | 提出平板模式边缘侧滑呼出侧边栏的功能提案 → [#871](https://github.com/AAswordman/Operit/issues/871) |
+| 2026-08-14 | DeepSeek Harness 运行时侧栏在 Operit 落地 → [commit a4a9264](https://github.com/AAswordman/Operit/commit/a4a9264108dd7ca81360d2037e3c4a91b615ac84) |
+| 2026-08-14 | 发布该侧栏包首个版本 v0.1.0 |
+| 2026-09-11 | 发布 v0.7.2（8,941 次下载） |
+| 2026-09-12 | 桌宠首次发布 |
+| 2026-09-15 | 侧边栏酒馆 v0.1.1 |
+| 2026-12 | 桌宠迭代至 v1.8.1，市场 4,041 下载 |
+
+## 开源贡献
+
+- [AAswordman/Operit #871](https://github.com/AAswordman/Operit/issues/871) — 平板模式边缘侧滑呼出/收起侧边栏。含复现环境、使用场景、期望行为与替代方案，被标记 `UI-UX`、`area:ui-layout`，由维护者认领并讨论。
+
+## 关注方向
+
+Android 应用与自动化 · AI Agent 运行时移植 · ToolPkg / MCP 生态
+
+---
+
+发布资产归档在 [OperitForge](https://github.com/zjxdzh/OperitForge)（由 Operit 发布流程自动生成，仅存放 release 资产）。数据截至 2026-12。
