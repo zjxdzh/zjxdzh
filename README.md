@@ -2,7 +2,7 @@
 
 Android × AI Agent。把桌面级运行时搬进手机，并做成能日常使用的小工具。
 
-我主要做 Operit 生态里的 ToolPkg 插件：一个自己主导的桌宠，两个参与共建的侧栏。
+我做两个生态的插件：Operit 上的 ToolPkg（一个自己主导的桌宠、两个参与共建的侧栏），以及 DeepSeek Harness 本身的桌面插件。
 
 ## 作品
 
@@ -23,6 +23,18 @@ Operit 平台的 ToolPkg 插件（`com.deskpet`）。桌面宠物形态的 DeepS
 [![Operit 包管理页面：作者 zjxdzh、分享者 zjxdzh，下载量 4041，点赞 26，评论 28](assets/deskpet-market.jpg)](https://github.com/zjxdzh/zjxdzh/blob/main/assets/deskpet-market.jpg)
 
 *点击查看原图。同一账号在 OperitForge 亦留有 [v1.0.0 / v1.0.1 的 GitHub 发布记录](https://github.com/zjxdzh/OperitForge/releases)。*
+
+### 现在在干嘛 · 主要开发者
+
+DeepSeek Harness 的桌面插件（`local-now-desktop`）。输入框上方点一下，用当前对话自己的模型读这一轮的记录，两三句话说明 agent 在做什么、为什么、做到哪一步；也可以直接敲 `/now`。
+
+| | |
+| --- | --- |
+| 仓库 | [zjxdzh/local-now-desktop](https://github.com/zjxdzh/local-now-desktop) |
+| 首次发布 | 2026-12-10 · v0.1.0 |
+| 实现 | Host 端注册 `/now` 命令并折叠本轮会话事件（目标、最近发言、12 个动作、todo 计划、轮次与用时），客户端在 `conversation.input.dock` 槽位渲染胶囊与结果卡片 |
+| 设计取舍 | 只在点按时调用一次模型，不轮询、不后台消耗额度；旁白只依据本轮事件，不新增外部服务 |
+| 安装 | `dsh plugin --profile web add github:zjxdzh/local-now-desktop` |
 
 ## 参与共建
 
@@ -60,6 +72,7 @@ AAswordsman & luojiaping & 空悲切 & zjxdzh
 | 2026-09-12 | 桌宠首次发布 |
 | 2026-09-15 | 侧边栏酒馆 v0.1.1 |
 | 2026-12 | 桌宠迭代至 v1.8.1，市场 4,041 下载 |
+| 2026-12-10 | 发布「现在在干嘛」桌面插件 v0.1.0 → [local-now-desktop](https://github.com/zjxdzh/local-now-desktop) |
 
 ## 开源贡献
 
